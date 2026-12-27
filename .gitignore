@@ -1,0 +1,41 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Sensitive credentials
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Exclude files exceeding GitHub LFS 2 GB limit
+/Python_Cleaning/user_logs_historical_cleaned.csv
+/Dataset/user_logs.csv/user_logs.csv
+/Python_Cleaning/user_logs_jan_feb_2017.csv
+
+# Large split dataset files
+/Python_Cleaning/Split_Files/
+
+# Large original datasets - exclude from GitHub
+/Dataset/user_logs.csv/user_logs.csv
+/Dataset/user_logs_v2.csv/data/churn_comp_refresh/user_logs_v2.csv
+/Excel/Dataset backup.xlsx/user_logs.csv/user_logs.csv
+/Excel/Dataset backup.xlsx/user_logs_v2.csv/data/churn_comp_refresh/user_logs_v2.csv
+/Python_Cleaning/user_logs_historical_cleaned.csv
+/Python_Cleaning/user_logs_jan_feb_2017.csv
+
+# Split dataset files - keep locally, don't push
+/Dataset/Split_Files/
+/Python_Cleaning/Split_Files/
+
+Split_Files/
